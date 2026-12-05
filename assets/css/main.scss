@@ -39,3 +39,162 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+/* Custom Modern Theme */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+    --portfolio-background: #F8F7F4;
+    --portfolio-card: #FFFFFF;
+    --portfolio-text: #252925;
+    --portfolio-accent: #526B56;
+    --portfolio-border: #E4E2DD;
+}
+
+/* General appearance */
+
+html {
+    font-size: 16px;
+}
+
+body {
+    background-color: var(--portfolio-background);
+    color: var(--portfolio-text);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.8;
+}
+
+/* Typography */
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    letter-spacing: -0.035em;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+h2 {
+    font-size: 1.9rem;
+}
+
+a {
+    color: var(--portfolio-accent);
+    text-decoration: none;
+}
+
+a:hover {
+    color: #344D38;
+}
+
+/* Navigation */
+
+.masthead {
+    background-color: var(--portfolio-background);
+    border-bottom: 1px solid var(--portfolio-border);
+}
+
+.greedy-nav {
+    background-color: transparent;
+}
+
+.greedy-nav a {
+    color: var(--portfolio-text);
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+/* Main content */
+
+.page__content {
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.page__title {
+    font-weight: 500;
+}
+
+.page__content h2 {
+    border-bottom: none;
+}
+
+/* Profile image */
+
+.author__avatar img {
+    border-radius: 16px;
+    padding: 0;
+    border: none;
+}
+
+/* Profile sidebar */
+
+.author__name {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.author__bio {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Buttons */
+
+.btn {
+    background-color: var(--portfolio-accent);
+    color: white;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+}
+
+/* Footer */
+
+.page__footer {
+    background-color: var(--portfolio-background);
+    border-top: 1px solid var(--portfolio-border);
+    color: var(--portfolio-text);
+}
+
+/* Sidebar default font size */
+
+.sidebar {
+    font-size: 1.4rem;
+}
+
+/* Name */
+
+.author__name,
+.author__name a {
+    font-size: 1.8rem !important;
+    font-weight: 550;
+    line-height: 1.2;
+}
+
+/* Biography and professional title */
+
+.author__bio,
+.author__bio p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Location, employer, and social links */
+
+.author__urls {
+    font-size: 1rem;
+}
+
+.author__urls li {
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.author__urls a {
+    font-size: 1rem;
+}

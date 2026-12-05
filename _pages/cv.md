@@ -18,7 +18,12 @@ Education
 
 Work experience
 ======
-* December 2020 - Present: Research Specialist
+* September 2024 - Present: Data Scientist
+  * Civilian Office of Police Accountability. Policy, Research, and Analysis Division
+  * Duties includes:  Leading the design and development of cloud data architecture, building automated ETL pipelines for investigative data integration and public reporting, developing computer vision and traditional machine learning models to identify patterns and practices of police misconduct, automating data analysis and reporting workflows, and advancing data governance and documentation to support police accountability, transparency, and evidence-based policymaking.
+  * Supervisor: Dr. Justin Escamilla
+  
+* December 2020 - March 2025: Research Specialist
   * Special Olympics Inc. Research and Evaluation, Data Science
   * Duties includes:  Leading the development of a data collection app, designing ETL pipelines for data integration, enhancing data analysis efficiency via Python programming, and creating dynamic data visualizations and interactive dashboards with PowerBI for in-depth programmatic analysis.
   * Supervisor: Dr. Ashlyn Smith
